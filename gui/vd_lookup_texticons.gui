@@ -1,0 +1,6123 @@
+# AUTO-GENERATED FILE — DO NOT HAND-EDIT IN PRODUCTION.
+# Proportional texticons (680 unique DDS textures) sized from native DDS headers.
+
+texticon = {
+	icon = vi0
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/generic_icons/information.dds"
+	}
+}
+texticon = {
+	icon = vi1
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/women_in_the_fields.dds"
+	}
+}
+texticon = {
+	icon = vi2
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/womens_suffrage.dds"
+	}
+}
+texticon = {
+	icon = vi3
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/women_in_the_workplace.dds"
+	}
+}
+texticon = {
+	icon = vi4
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/solidarity.dds"
+	}
+}
+texticon = {
+	icon = vi5
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/women_own_property.dds"
+	}
+}
+texticon = {
+	icon = vi6
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds"
+	}
+}
+texticon = {
+	icon = vi7
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds"
+	}
+}
+texticon = {
+	icon = vi8
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/old_age_pension.dds"
+	}
+}
+texticon = {
+	icon = vi9
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/stock_exchanges.dds"
+	}
+}
+texticon = {
+	icon = vi10
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/natural_harbors.dds"
+	}
+}
+texticon = {
+	icon = vi11
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/fjords.dds"
+	}
+}
+texticon = {
+	icon = vi12
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/river.dds"
+	}
+}
+texticon = {
+	icon = vi13
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_emergency_relief.dds"
+	}
+}
+texticon = {
+	icon = vi14
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/macroeconomics.dds"
+	}
+}
+texticon = {
+	icon = vi15
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/zeppelins.dds"
+	}
+}
+texticon = {
+	icon = vi16
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds"
+	}
+}
+texticon = {
+	icon = vi17
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_coins_negative.dds"
+	}
+}
+texticon = {
+	icon = vi18
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds"
+	}
+}
+texticon = {
+	icon = vi19
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/traditionalism.dds"
+	}
+}
+texticon = {
+	icon = vi20
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_fist_positive.dds"
+	}
+}
+texticon = {
+	icon = vi21
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds"
+	}
+}
+texticon = {
+	icon = vi22
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	}
+}
+texticon = {
+	icon = vi23
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_road_maintenance.dds"
+	}
+}
+texticon = {
+	icon = vi24
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/job_creators.dds"
+	}
+}
+texticon = {
+	icon = vi25
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_steel.dds"
+	}
+}
+texticon = {
+	icon = vi26
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/peru_empresas_electricas_asociadas.dds"
+	}
+}
+texticon = {
+	icon = vi27
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/colonial_business.dds"
+	}
+}
+texticon = {
+	icon = vi28
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_ynchausti_y_compania.dds"
+	}
+}
+texticon = {
+	icon = vi29
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/mountain.dds"
+	}
+}
+texticon = {
+	icon = vi30
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds"
+	}
+}
+texticon = {
+	icon = vi31
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/dry_climate.dds"
+	}
+}
+texticon = {
+	icon = vi32
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/resources_lumber.dds"
+	}
+}
+texticon = {
+	icon = vi33
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/work_to_rule.dds"
+	}
+}
+texticon = {
+	icon = vi34
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_fist_negative.dds"
+	}
+}
+texticon = {
+	icon = vi35
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/swamp.dds"
+	}
+}
+texticon = {
+	icon = vi36
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/cold_climate.dds"
+	}
+}
+texticon = {
+	icon = vi37
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_construction.dds"
+	}
+}
+texticon = {
+	icon = vi38
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/reinforced_concrete.dds"
+	}
+}
+texticon = {
+	icon = vi39
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/pneumatic_tools.dds"
+	}
+}
+texticon = {
+	icon = vi40
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_ik_poznanski_cotton_products.dds"
+	}
+}
+texticon = {
+	icon = vi41
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_sumitomo.dds"
+	}
+}
+texticon = {
+	icon = vi42
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/india_tata.dds"
+	}
+}
+texticon = {
+	icon = vi43
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_van_vlissingen_en_dudok_van_heel.dds"
+	}
+}
+texticon = {
+	icon = vi44
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_witkowitzer_bergbau_und_huttengewerkschaft.dds"
+	}
+}
+texticon = {
+	icon = vi45
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_encourage_manufacturing_industry.dds"
+	}
+}
+texticon = {
+	icon = vi46
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds"
+	}
+}
+texticon = {
+	icon = vi47
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/industrial_organizers.dds"
+	}
+}
+texticon = {
+	icon = vi48
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_metalworks.dds"
+	}
+}
+texticon = {
+	icon = vi49
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_negative.dds"
+	}
+}
+texticon = {
+	icon = vi50
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expert_entrepreneur.dds"
+	}
+}
+texticon = {
+	icon = vi51
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_entrepreneur.dds"
+	}
+}
+texticon = {
+	icon = vi52
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/ambitious.dds"
+	}
+}
+texticon = {
+	icon = vi53
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/basic_entrepreneur.dds"
+	}
+}
+texticon = {
+	icon = vi54
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/master_bureaucrat.dds"
+	}
+}
+texticon = {
+	icon = vi55
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/meticulous.dds"
+	}
+}
+texticon = {
+	icon = vi56
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds"
+	}
+}
+texticon = {
+	icon = vi57
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	}
+}
+texticon = {
+	icon = vi58
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/inept.dds"
+	}
+}
+texticon = {
+	icon = vi59
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds"
+	}
+}
+texticon = {
+	icon = vi60
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds"
+	}
+}
+texticon = {
+	icon = vi61
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/neo_absolutism.dds"
+	}
+}
+texticon = {
+	icon = vi62
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/single_party_state.dds"
+	}
+}
+texticon = {
+	icon = vi63
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/autocracy.dds"
+	}
+}
+texticon = {
+	icon = vi64
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/bakufu.dds"
+	}
+}
+texticon = {
+	icon = vi65
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/caesaropapism.dds"
+	}
+}
+texticon = {
+	icon = vi66
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/elder_council.dds"
+	}
+}
+texticon = {
+	icon = vi67
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/ethnostate.dds"
+	}
+}
+texticon = {
+	icon = vi68
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/people_of_the_book.dds"
+	}
+}
+texticon = {
+	icon = vi69
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/monarchy.dds"
+	}
+}
+texticon = {
+	icon = vi70
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/outlawed_dissent.dds"
+	}
+}
+texticon = {
+	icon = vi71
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/state_atheism.dds"
+	}
+}
+texticon = {
+	icon = vi72
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/state_religion.dds"
+	}
+}
+texticon = {
+	icon = vi73
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/theocracy.dds"
+	}
+}
+texticon = {
+	icon = vi74
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/national_supremacy.dds"
+	}
+}
+texticon = {
+	icon = vi75
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/bandit.dds"
+	}
+}
+texticon = {
+	icon = vi76
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/bigoted.dds"
+	}
+}
+texticon = {
+	icon = vi77
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/censorship.dds"
+	}
+}
+texticon = {
+	icon = vi78
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/chiefdom.dds"
+	}
+}
+texticon = {
+	icon = vi79
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/colonial_administration.dds"
+	}
+}
+texticon = {
+	icon = vi80
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/corporate_state.dds"
+	}
+}
+texticon = {
+	icon = vi81
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/elder.dds"
+	}
+}
+texticon = {
+	icon = vi82
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/freedom_of_conscience.dds"
+	}
+}
+texticon = {
+	icon = vi83
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/labour_suffrage.dds"
+	}
+}
+texticon = {
+	icon = vi84
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/landed_voting.dds"
+	}
+}
+texticon = {
+	icon = vi85
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/official_nationality.dds"
+	}
+}
+texticon = {
+	icon = vi86
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/oligarchy.dds"
+	}
+}
+texticon = {
+	icon = vi87
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/organic_regulation.dds"
+	}
+}
+texticon = {
+	icon = vi88
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/presidential_republic.dds"
+	}
+}
+texticon = {
+	icon = vi89
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/racial_segregation.dds"
+	}
+}
+texticon = {
+	icon = vi90
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/social_monarchy.dds"
+	}
+}
+texticon = {
+	icon = vi91
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/social_banditry.dds"
+	}
+}
+texticon = {
+	icon = vi92
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/imperial_subjecthood.dds"
+	}
+}
+texticon = {
+	icon = vi93
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/technocracy.dds"
+	}
+}
+texticon = {
+	icon = vi94
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/wealth_voting.dds"
+	}
+}
+texticon = {
+	icon = vi95
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/wrathful.dds"
+	}
+}
+texticon = {
+	icon = vi96
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/census_voting.dds"
+	}
+}
+texticon = {
+	icon = vi97
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/cultural_exclusion.dds"
+	}
+}
+texticon = {
+	icon = vi98
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/right_of_assembly.dds"
+	}
+}
+texticon = {
+	icon = vi99
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/tolerant.dds"
+	}
+}
+texticon = {
+	icon = vi100
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/isolationism.dds"
+	}
+}
+texticon = {
+	icon = vi101
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/command_economy.dds"
+	}
+}
+texticon = {
+	icon = vi102
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/sakoku.dds"
+	}
+}
+texticon = {
+	icon = vi103
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expert_political_operator.dds"
+	}
+}
+texticon = {
+	icon = vi104
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/be_fruitful_and_multiply.dds"
+	}
+}
+texticon = {
+	icon = vi105
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_german_unifier_ruler.dds"
+	}
+}
+texticon = {
+	icon = vi106
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/cruel.dds"
+	}
+}
+texticon = {
+	icon = vi107
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/divine_right.dds"
+	}
+}
+texticon = {
+	icon = vi108
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/patriotic_fervor.dds"
+	}
+}
+texticon = {
+	icon = vi109
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_political_operator.dds"
+	}
+}
+texticon = {
+	icon = vi110
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_jiangnan_weaving_bureaus.dds"
+	}
+}
+texticon = {
+	icon = vi111
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/mass_communication.dds"
+	}
+}
+texticon = {
+	icon = vi112
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/mass_propaganda.dds"
+	}
+}
+texticon = {
+	icon = vi113
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/nationalism.dds"
+	}
+}
+texticon = {
+	icon = vi114
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/pan_nationalism.dds"
+	}
+}
+texticon = {
+	icon = vi115
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/political_agitation.dds"
+	}
+}
+texticon = {
+	icon = vi116
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/colonial_military.dds"
+	}
+}
+texticon = {
+	icon = vi117
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/basic_political_operator.dds"
+	}
+}
+texticon = {
+	icon = vi118
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/middle_managers.dds"
+	}
+}
+texticon = {
+	icon = vi119
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/veteran_consultation.dds"
+	}
+}
+texticon = {
+	icon = vi120
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/family_ties.dds"
+	}
+}
+texticon = {
+	icon = vi121
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/ruthless.dds"
+	}
+}
+texticon = {
+	icon = vi122
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/old_ways.dds"
+	}
+}
+texticon = {
+	icon = vi123
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/noble_privileges.dds"
+	}
+}
+texticon = {
+	icon = vi124
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds"
+	}
+}
+texticon = {
+	icon = vi125
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/compliant.dds"
+	}
+}
+texticon = {
+	icon = vi126
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/xenophobia.dds"
+	}
+}
+texticon = {
+	icon = vi127
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/trait_child.dds"
+	}
+}
+texticon = {
+	icon = vi128
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/anarchy.dds"
+	}
+}
+texticon = {
+	icon = vi129
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_paper.dds"
+	}
+}
+texticon = {
+	icon = vi130
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/treasury_bonds.dds"
+	}
+}
+texticon = {
+	icon = vi131
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_ong_lung_sheng_tea_company.dds"
+	}
+}
+texticon = {
+	icon = vi132
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_societe_francaise_charbonnages_du_tonkin.dds"
+	}
+}
+texticon = {
+	icon = vi133
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/sefs_distribute_funds.dds"
+	}
+}
+texticon = {
+	icon = vi134
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/behaviorism.dds"
+	}
+}
+texticon = {
+	icon = vi135
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/empiricism.dds"
+	}
+}
+texticon = {
+	icon = vi136
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/philosophical_pragmatism.dds"
+	}
+}
+texticon = {
+	icon = vi137
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/psychiatry.dds"
+	}
+}
+texticon = {
+	icon = vi138
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/psychoanalysis.dds"
+	}
+}
+texticon = {
+	icon = vi139
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/masterful_diplomat.dds"
+	}
+}
+texticon = {
+	icon = vi140
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/aesthete.dds"
+	}
+}
+texticon = {
+	icon = vi141
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_diplomat.dds"
+	}
+}
+texticon = {
+	icon = vi142
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_silk_and_dye.dds"
+	}
+}
+texticon = {
+	icon = vi143
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/basic_diplomat.dds"
+	}
+}
+texticon = {
+	icon = vi144
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/charismatic.dds"
+	}
+}
+texticon = {
+	icon = vi145
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_ludwig_moser_and_sons.dds"
+	}
+}
+texticon = {
+	icon = vi146
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_kinkozan_sobei.dds"
+	}
+}
+texticon = {
+	icon = vi147
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_maison_worth.dds"
+	}
+}
+texticon = {
+	icon = vi148
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/alcoholic.dds"
+	}
+}
+texticon = {
+	icon = vi149
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/senile.dds"
+	}
+}
+texticon = {
+	icon = vi150
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/legacy_slavery.dds"
+	}
+}
+texticon = {
+	icon = vi151
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/syphilis.dds"
+	}
+}
+texticon = {
+	icon = vi152
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/slave_trade.dds"
+	}
+}
+texticon = {
+	icon = vi153
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/cautious.dds"
+	}
+}
+texticon = {
+	icon = vi154
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/laissez_faire.dds"
+	}
+}
+texticon = {
+	icon = vi155
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/engines_of_progress.dds"
+	}
+}
+texticon = {
+	icon = vi156
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_yasuda.dds"
+	}
+}
+texticon = {
+	icon = vi157
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/banking.dds"
+	}
+}
+texticon = {
+	icon = vi158
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/central_banking.dds"
+	}
+}
+texticon = {
+	icon = vi159
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/international_exchange_standards.dds"
+	}
+}
+texticon = {
+	icon = vi160
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/modern_financial_instruments.dds"
+	}
+}
+texticon = {
+	icon = vi161
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/mutual_funds.dds"
+	}
+}
+texticon = {
+	icon = vi162
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_gold_mining.dds"
+	}
+}
+texticon = {
+	icon = vi163
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/protected_speech.dds"
+	}
+}
+texticon = {
+	icon = vi164
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/imperial_tobacco.dds"
+	}
+}
+texticon = {
+	icon = vi165
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/innovative.dds"
+	}
+}
+texticon = {
+	icon = vi166
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/chinese_kaiping_mining_company.dds"
+	}
+}
+texticon = {
+	icon = vi167
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/vietnam_nam_dinh.dds"
+	}
+}
+texticon = {
+	icon = vi168
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/korea_sunhwaguk.dds"
+	}
+}
+texticon = {
+	icon = vi169
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/philips.dds"
+	}
+}
+texticon = {
+	icon = vi170
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_russisch_baltische_waggon_fabrik.dds"
+	}
+}
+texticon = {
+	icon = vi171
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_promote_social_mobility.dds"
+	}
+}
+texticon = {
+	icon = vi172
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/private_schools.dds"
+	}
+}
+texticon = {
+	icon = vi173
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/public_schools.dds"
+	}
+}
+texticon = {
+	icon = vi174
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_establish_missions.dds"
+	}
+}
+texticon = {
+	icon = vi175
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/religious_schools.dds"
+	}
+}
+texticon = {
+	icon = vi176
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/pious_fiction.dds"
+	}
+}
+texticon = {
+	icon = vi177
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/no_womens_rights.dds"
+	}
+}
+texticon = {
+	icon = vi178
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_food.dds"
+	}
+}
+texticon = {
+	icon = vi179
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_noda_shoyu.dds"
+	}
+}
+texticon = {
+	icon = vi180
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_oriental_consolidated_mining.dds"
+	}
+}
+texticon = {
+	icon = vi181
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/public_health_insurance.dds"
+	}
+}
+texticon = {
+	icon = vi182
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/charitable_health_system.dds"
+	}
+}
+texticon = {
+	icon = vi183
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/colonial_extraction.dds"
+	}
+}
+texticon = {
+	icon = vi184
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ingolstadt_electrical_company.dds"
+	}
+}
+texticon = {
+	icon = vi185
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/imperious.dds"
+	}
+}
+texticon = {
+	icon = vi186
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/timed_modifier_icons/modifier_fire_positive.dds"
+	}
+}
+texticon = {
+	icon = vi187
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/russian_vodka_monopoly.dds"
+	}
+}
+texticon = {
+	icon = vi188
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/arthur_guinness_son.dds"
+	}
+}
+texticon = {
+	icon = vi189
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/avant_garde.dds"
+	}
+}
+texticon = {
+	icon = vi190
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_colonial_plantations_1.dds"
+	}
+}
+texticon = {
+	icon = vi191
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/corporatism.dds"
+	}
+}
+texticon = {
+	icon = vi192
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_textiles.dds"
+	}
+}
+texticon = {
+	icon = vi193
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/right_to_associate.dds"
+	}
+}
+texticon = {
+	icon = vi194
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/manila_la_fabrica_de_cerveza_san_miguel.dds"
+	}
+}
+texticon = {
+	icon = vi195
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/colonial_local.dds"
+	}
+}
+texticon = {
+	icon = vi196
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_assam_company.dds"
+	}
+}
+texticon = {
+	icon = vi197
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_companhia_uniao_fabril.dds"
+	}
+}
+texticon = {
+	icon = vi198
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/dedicated_police.dds"
+	}
+}
+texticon = {
+	icon = vi199
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_gebruder_thonet.dds"
+	}
+}
+texticon = {
+	icon = vi200
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/gb_great_western_railway.dds"
+	}
+}
+texticon = {
+	icon = vi201
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/guaranteed_liberties.dds"
+	}
+}
+texticon = {
+	icon = vi202
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/militarized_police.dds"
+	}
+}
+texticon = {
+	icon = vi203
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/anti_strike_laws.dds"
+	}
+}
+texticon = {
+	icon = vi204
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/materiel_waste.dds"
+	}
+}
+texticon = {
+	icon = vi205
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/combination_acts.dds"
+	}
+}
+texticon = {
+	icon = vi206
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/basque_altos_hornos_de_vizcaya.dds"
+	}
+}
+texticon = {
+	icon = vi207
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/farmers_markets.dds"
+	}
+}
+texticon = {
+	icon = vi208
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/basileiades.dds"
+	}
+}
+texticon = {
+	icon = vi209
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/romania_cfr.dds"
+	}
+}
+texticon = {
+	icon = vi210
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/bolivia_csfa.dds"
+	}
+}
+texticon = {
+	icon = vi211
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/franco_belge.dds"
+	}
+}
+texticon = {
+	icon = vi212
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/russian_putilov.dds"
+	}
+}
+texticon = {
+	icon = vi213
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/great_plains.dds"
+	}
+}
+texticon = {
+	icon = vi214
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/good_soils.dds"
+	}
+}
+texticon = {
+	icon = vi215
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/appointed_bureaucrats.dds"
+	}
+}
+texticon = {
+	icon = vi216
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/central_archives.dds"
+	}
+}
+texticon = {
+	icon = vi217
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/central_planning.dds"
+	}
+}
+texticon = {
+	icon = vi218
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/centralization.dds"
+	}
+}
+texticon = {
+	icon = vi219
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/identification_documents.dds"
+	}
+}
+texticon = {
+	icon = vi220
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/mass_surveillance.dds"
+	}
+}
+texticon = {
+	icon = vi221
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/free_trade.dds"
+	}
+}
+texticon = {
+	icon = vi222
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/panama_company.dds"
+	}
+}
+texticon = {
+	icon = vi223
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/suez_company.dds"
+	}
+}
+texticon = {
+	icon = vi224
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_white_star_line.dds"
+	}
+}
+texticon = {
+	icon = vi225
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_compania_sansinena_de_carnes_congeladas.dds"
+	}
+}
+texticon = {
+	icon = vi226
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_a_markwald_and_company.dds"
+	}
+}
+texticon = {
+	icon = vi227
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_david_sasson_and_co.dds"
+	}
+}
+texticon = {
+	icon = vi228
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_elso_budapesti_gozmalom.dds"
+	}
+}
+texticon = {
+	icon = vi229
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_guthrie.dds"
+	}
+}
+texticon = {
+	icon = vi230
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsui.dds"
+	}
+}
+texticon = {
+	icon = vi231
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_nhm.dds"
+	}
+}
+texticon = {
+	icon = vi232
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_ralli_brothers.dds"
+	}
+}
+texticon = {
+	icon = vi233
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_ramirez.dds"
+	}
+}
+texticon = {
+	icon = vi234
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/corporate_charters.dds"
+	}
+}
+texticon = {
+	icon = vi235
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/corporate_management.dds"
+	}
+}
+texticon = {
+	icon = vi236
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/investment_banks.dds"
+	}
+}
+texticon = {
+	icon = vi237
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/joint_stock_companies.dds"
+	}
+}
+texticon = {
+	icon = vi238
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expert_offensive_planner.dds"
+	}
+}
+texticon = {
+	icon = vi239
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/direct.dds"
+	}
+}
+texticon = {
+	icon = vi240
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_offensive_planner.dds"
+	}
+}
+texticon = {
+	icon = vi241
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/extra_supplies.dds"
+	}
+}
+texticon = {
+	icon = vi242
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/chile_fabrica_de_armas_de_la_nacion.dds"
+	}
+}
+texticon = {
+	icon = vi243
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/luxurious_supplies.dds"
+	}
+}
+texticon = {
+	icon = vi244
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/basic_offensive_planner.dds"
+	}
+}
+texticon = {
+	icon = vi245
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/spain_fabrica_de_armas_de_trubia.dds"
+	}
+}
+texticon = {
+	icon = vi246
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/manfred_weiss.dds"
+	}
+}
+texticon = {
+	icon = vi247
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/france_saint_etienne.dds"
+	}
+}
+texticon = {
+	icon = vi248
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_napoleon_of_the_americas.dds"
+	}
+}
+texticon = {
+	icon = vi249
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/inexperienced.dds"
+	}
+}
+texticon = {
+	icon = vi250
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/kidney_stones.dds"
+	}
+}
+texticon = {
+	icon = vi251
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/romantic.dds"
+	}
+}
+texticon = {
+	icon = vi252
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/shellshocked.dds"
+	}
+}
+texticon = {
+	icon = vi253
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expert_defensive_strategist.dds"
+	}
+}
+texticon = {
+	icon = vi254
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_defensive_strategist.dds"
+	}
+}
+texticon = {
+	icon = vi255
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/basic_defensive_strategist.dds"
+	}
+}
+texticon = {
+	icon = vi256
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/stalwart_defender.dds"
+	}
+}
+texticon = {
+	icon = vi257
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/paraguay_la_rosada.dds"
+	}
+}
+texticon = {
+	icon = vi258
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/oevg.dds"
+	}
+}
+texticon = {
+	icon = vi259
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/zastava.dds"
+	}
+}
+texticon = {
+	icon = vi260
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_colt_firearms.dds"
+	}
+}
+texticon = {
+	icon = vi261
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/wargaming.dds"
+	}
+}
+texticon = {
+	icon = vi262
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_weapons.dds"
+	}
+}
+texticon = {
+	icon = vi263
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/fiat.dds"
+	}
+}
+texticon = {
+	icon = vi264
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ansaldo.dds"
+	}
+}
+texticon = {
+	icon = vi265
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/concrete_fortifications.dds"
+	}
+}
+texticon = {
+	icon = vi266
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/defense_in_depth.dds"
+	}
+}
+texticon = {
+	icon = vi267
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/field_works.dds"
+	}
+}
+texticon = {
+	icon = vi268
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/german_rheinmetall.dds"
+	}
+}
+texticon = {
+	icon = vi269
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/firebrand_orator3.dds"
+	}
+}
+texticon = {
+	icon = vi270
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_general_revanche.dds"
+	}
+}
+texticon = {
+	icon = vi271
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_great_reformer.dds"
+	}
+}
+texticon = {
+	icon = vi272
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_mazzini_popularity.dds"
+	}
+}
+texticon = {
+	icon = vi273
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_nightingale_popularity.dds"
+	}
+}
+texticon = {
+	icon = vi274
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_restitutor_orbis.dds"
+	}
+}
+texticon = {
+	icon = vi275
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_el_excelentisimo.dds"
+	}
+}
+texticon = {
+	icon = vi276
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_luxemburg_in_exile.dds"
+	}
+}
+texticon = {
+	icon = vi277
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_passionate_academic.dds"
+	}
+}
+texticon = {
+	icon = vi278
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/demagogue_orator2.dds"
+	}
+}
+texticon = {
+	icon = vi279
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_napoleonic_return.dds"
+	}
+}
+texticon = {
+	icon = vi280
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/celebrity_commander.dds"
+	}
+}
+texticon = {
+	icon = vi281
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_pedro_legitimacy.dds"
+	}
+}
+texticon = {
+	icon = vi282
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/brave.dds"
+	}
+}
+texticon = {
+	icon = vi283
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expensive_tastes.dds"
+	}
+}
+texticon = {
+	icon = vi284
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/honorable.dds"
+	}
+}
+texticon = {
+	icon = vi285
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/inspirational_orator1.dds"
+	}
+}
+texticon = {
+	icon = vi286
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_blanqui_is_free.dds"
+	}
+}
+texticon = {
+	icon = vi287
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_curly_haired_orpheus.dds"
+	}
+}
+texticon = {
+	icon = vi288
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_lenin_popularity.dds"
+	}
+}
+texticon = {
+	icon = vi289
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_maurras_popularity.dds"
+	}
+}
+texticon = {
+	icon = vi290
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/cocaine_addiction.dds"
+	}
+}
+texticon = {
+	icon = vi291
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expert_artillery_commander.dds"
+	}
+}
+texticon = {
+	icon = vi292
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expert_cavalry_commander.dds"
+	}
+}
+texticon = {
+	icon = vi293
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expert_convoy_raider.dds"
+	}
+}
+texticon = {
+	icon = vi294
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expert_naval_commander.dds"
+	}
+}
+texticon = {
+	icon = vi295
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/explorer.dds"
+	}
+}
+texticon = {
+	icon = vi296
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_john_brown_popularity.dds"
+	}
+}
+texticon = {
+	icon = vi297
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_emperor_norton_popularity.dds"
+	}
+}
+texticon = {
+	icon = vi298
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_artillery_commander.dds"
+	}
+}
+texticon = {
+	icon = vi299
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_cavalry_commander.dds"
+	}
+}
+texticon = {
+	icon = vi300
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_convoy_raider.dds"
+	}
+}
+texticon = {
+	icon = vi301
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_naval_commander.dds"
+	}
+}
+texticon = {
+	icon = vi302
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/literary.dds"
+	}
+}
+texticon = {
+	icon = vi303
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/reckless.dds"
+	}
+}
+texticon = {
+	icon = vi304
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/scarred.dds"
+	}
+}
+texticon = {
+	icon = vi305
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_agent_of_the_sovereign.dds"
+	}
+}
+texticon = {
+	icon = vi306
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/basic_artillery_commander.dds"
+	}
+}
+texticon = {
+	icon = vi307
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/cavalry_commander.dds"
+	}
+}
+texticon = {
+	icon = vi308
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/basic_naval_commander.dds"
+	}
+}
+texticon = {
+	icon = vi309
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/convoy_raider_commander.dds"
+	}
+}
+texticon = {
+	icon = vi310
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/pillager.dds"
+	}
+}
+texticon = {
+	icon = vi311
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/political_appointee.dds"
+	}
+}
+texticon = {
+	icon = vi312
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/hedonist.dds"
+	}
+}
+texticon = {
+	icon = vi313
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/arrogant.dds"
+	}
+}
+texticon = {
+	icon = vi314
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/grifter.dds"
+	}
+}
+texticon = {
+	icon = vi315
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/opium_addiction.dds"
+	}
+}
+texticon = {
+	icon = vi316
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/reserved.dds"
+	}
+}
+texticon = {
+	icon = vi317
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/psychological_affliction.dds"
+	}
+}
+texticon = {
+	icon = vi318
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_encourage_agricultural_industry.dds"
+	}
+}
+texticon = {
+	icon = vi319
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/honest_work.dds"
+	}
+}
+texticon = {
+	icon = vi320
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_fiskars_aktiebolag.dds"
+	}
+}
+texticon = {
+	icon = vi321
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_massey_harris.dds"
+	}
+}
+texticon = {
+	icon = vi322
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/resources_grazing.dds"
+	}
+}
+texticon = {
+	icon = vi323
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/extraction_economy.dds"
+	}
+}
+texticon = {
+	icon = vi324
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/industry_banned.dds"
+	}
+}
+texticon = {
+	icon = vi325
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_norsk_hydro.dds"
+	}
+}
+texticon = {
+	icon = vi326
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_office_cherifien_des_phosphates.dds"
+	}
+}
+texticon = {
+	icon = vi327
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/resources_exotic.dds"
+	}
+}
+texticon = {
+	icon = vi328
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_anglo_sicilian_sulphur_company.dds"
+	}
+}
+texticon = {
+	icon = vi329
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_jakub_klein.dds"
+	}
+}
+texticon = {
+	icon = vi330
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_lanfang_kongsi.dds"
+	}
+}
+texticon = {
+	icon = vi331
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/poor_soils.dds"
+	}
+}
+texticon = {
+	icon = vi332
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_paradox.dds"
+	}
+}
+texticon = {
+	icon = vi333
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/argentina_centro_vitivinicola_nacional.dds"
+	}
+}
+texticon = {
+	icon = vi334
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ccci.dds"
+	}
+}
+texticon = {
+	icon = vi335
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/france_cgv.dds"
+	}
+}
+texticon = {
+	icon = vi336
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ricordi.dds"
+	}
+}
+texticon = {
+	icon = vi337
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/chinese_jingdezhen_kilns.dds"
+	}
+}
+texticon = {
+	icon = vi338
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/noblesse_oblige.dds"
+	}
+}
+texticon = {
+	icon = vi339
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/propagandists.dds"
+	}
+}
+texticon = {
+	icon = vi340
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/chemins_de_fer_orientaux.dds"
+	}
+}
+texticon = {
+	icon = vi341
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_companhia_geral_da_agricultura_das_vinhas_do_alto_douro.dds"
+	}
+}
+texticon = {
+	icon = vi342
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_de_beers.dds"
+	}
+}
+texticon = {
+	icon = vi343
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_konigliche_porzellan_manufaktur_meissen.dds"
+	}
+}
+texticon = {
+	icon = vi344
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/company_la_hispano_suiza.dds"
+	}
+}
+texticon = {
+	icon = vi345
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/historical_mm_nicolas_portalis_et_cie.dds"
+	}
+}
+texticon = {
+	icon = vi346
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/organized_sports.dds"
+	}
+}
+texticon = {
+	icon = vi347
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/popular_commander.dds"
+	}
+}
+texticon = {
+	icon = vi348
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/russian_savva_morozov_and_sons.dds"
+	}
+}
+texticon = {
+	icon = vi349
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_wine_and_fruit.dds"
+	}
+}
+texticon = {
+	icon = vi350
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/camera.dds"
+	}
+}
+texticon = {
+	icon = vi351
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/film.dds"
+	}
+}
+texticon = {
+	icon = vi352
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/gb_jb_co.dds"
+	}
+}
+texticon = {
+	icon = vi353
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_mantero_seta.dds"
+	}
+}
+texticon = {
+	icon = vi354
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_maple_and_co.dds"
+	}
+}
+texticon = {
+	icon = vi355
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_pedro_domecq.dds"
+	}
+}
+texticon = {
+	icon = vi356
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/historical_persshelk.dds"
+	}
+}
+texticon = {
+	icon = vi357
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/realism.dds"
+	}
+}
+texticon = {
+	icon = vi358
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/romanticism.dds"
+	}
+}
+texticon = {
+	icon = vi359
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_romeo_y_julieta.dds"
+	}
+}
+texticon = {
+	icon = vi360
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/traditionalist_commander.dds"
+	}
+}
+texticon = {
+	icon = vi361
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/scandalous.dds"
+	}
+}
+texticon = {
+	icon = vi362
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/social_criticism.dds"
+	}
+}
+texticon = {
+	icon = vi363
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/american_united_fruit_co.dds"
+	}
+}
+texticon = {
+	icon = vi364
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_john_holt.dds"
+	}
+}
+texticon = {
+	icon = vi365
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/colonial_plantation.dds"
+	}
+}
+texticon = {
+	icon = vi366
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/special_character_traits/special_character_japanese_emperor.dds"
+	}
+}
+texticon = {
+	icon = vi367
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_armor_high.dds"
+	}
+}
+texticon = {
+	icon = vi368
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_armor_mid.dds"
+	}
+}
+texticon = {
+	icon = vi369
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_armor_low.dds"
+	}
+}
+texticon = {
+	icon = vi370
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_propulsion_high.dds"
+	}
+}
+texticon = {
+	icon = vi371
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_propulsion_mid.dds"
+	}
+}
+texticon = {
+	icon = vi372
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_propulsion_low.dds"
+	}
+}
+texticon = {
+	icon = vi373
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/tactful.dds"
+	}
+}
+texticon = {
+	icon = vi374
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_guns_high.dds"
+	}
+}
+texticon = {
+	icon = vi375
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_guns_mid.dds"
+	}
+}
+texticon = {
+	icon = vi376
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_guns_low.dds"
+	}
+}
+texticon = {
+	icon = vi377
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_range_high.dds"
+	}
+}
+texticon = {
+	icon = vi378
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_range_mid.dds"
+	}
+}
+texticon = {
+	icon = vi379
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/ship_designer_icons/ship_designer_range_low.dds"
+	}
+}
+texticon = {
+	icon = vi380
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/erudite.dds"
+	}
+}
+texticon = {
+	icon = vi381
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/sickly.dds"
+	}
+}
+texticon = {
+	icon = vi382
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/resources_fish.dds"
+	}
+}
+texticon = {
+	icon = vi383
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/pious.dds"
+	}
+}
+texticon = {
+	icon = vi384
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/persistent.dds"
+	}
+}
+texticon = {
+	icon = vi385
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/warrior_caste.dds"
+	}
+}
+texticon = {
+	icon = vi386
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/imposing.dds"
+	}
+}
+texticon = {
+	icon = vi387
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/professional_army.dds"
+	}
+}
+texticon = {
+	icon = vi388
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/france_schneider_et_cie.dds"
+	}
+}
+texticon = {
+	icon = vi389
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/national_militia.dds"
+	}
+}
+texticon = {
+	icon = vi390
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/war_propaganda.dds"
+	}
+}
+texticon = {
+	icon = vi391
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/mass_conscription.dds"
+	}
+}
+texticon = {
+	icon = vi392
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/forced_march.dds"
+	}
+}
+texticon = {
+	icon = vi393
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/peasant_levies.dds"
+	}
+}
+texticon = {
+	icon = vi394
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/wounded.dds"
+	}
+}
+texticon = {
+	icon = vi395
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_greener_grass_campaign.dds"
+	}
+}
+texticon = {
+	icon = vi396
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/russian_branobel.dds"
+	}
+}
+texticon = {
+	icon = vi397
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_oil.dds"
+	}
+}
+texticon = {
+	icon = vi398
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_la_gran_azucarera.dds"
+	}
+}
+texticon = {
+	icon = vi399
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/oriental_development_company.dds"
+	}
+}
+texticon = {
+	icon = vi400
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/extraordinary_commission.dds"
+	}
+}
+texticon = {
+	icon = vi401
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/okhrana.dds"
+	}
+}
+texticon = {
+	icon = vi402
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/secret_police.dds"
+	}
+}
+texticon = {
+	icon = vi403
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/shinsengumi.dds"
+	}
+}
+texticon = {
+	icon = vi404
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/national_guard.dds"
+	}
+}
+texticon = {
+	icon = vi405
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/chinese_hanyang_arsenal.dds"
+	}
+}
+texticon = {
+	icon = vi406
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/chocolate.dds"
+	}
+}
+texticon = {
+	icon = vi407
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/liquor.dds"
+	}
+}
+texticon = {
+	icon = vi408
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_mate_gavrilovic.dds"
+	}
+}
+texticon = {
+	icon = vi409
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/opium.dds"
+	}
+}
+texticon = {
+	icon = vi410
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/tobacco.dds"
+	}
+}
+texticon = {
+	icon = vi411
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/beetle_eared.dds"
+	}
+}
+texticon = {
+	icon = vi412
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/hemophilia.dds"
+	}
+}
+texticon = {
+	icon = vi413
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/tuberculosis.dds"
+	}
+}
+texticon = {
+	icon = vi414
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/cancer.dds"
+	}
+}
+texticon = {
+	icon = vi415
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/egyptian_rail.dds"
+	}
+}
+texticon = {
+	icon = vi416
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/brazil_sao_paulo_railway.dds"
+	}
+}
+texticon = {
+	icon = vi417
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/da_afghan_nassaji_sherkat.dds"
+	}
+}
+texticon = {
+	icon = vi418
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/turkish_petroleum_company.dds"
+	}
+}
+texticon = {
+	icon = vi419
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/army_reserves.dds"
+	}
+}
+texticon = {
+	icon = vi420
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/enlistment_offices.dds"
+	}
+}
+texticon = {
+	icon = vi421
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/logistics_tech.dds"
+	}
+}
+texticon = {
+	icon = vi422
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/mandatory_service.dds"
+	}
+}
+texticon = {
+	icon = vi423
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/misr.dds"
+	}
+}
+texticon = {
+	icon = vi424
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/peru_peruvian_amazon_company.dds"
+	}
+}
+texticon = {
+	icon = vi425
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_home_goods.dds"
+	}
+}
+texticon = {
+	icon = vi426
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/gb_bolckow_vaughan_and_co.dds"
+	}
+}
+texticon = {
+	icon = vi427
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/american_carnegie_steel.dds"
+	}
+}
+texticon = {
+	icon = vi428
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_fishing.dds"
+	}
+}
+texticon = {
+	icon = vi429
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_promote_national_values.dds"
+	}
+}
+texticon = {
+	icon = vi430
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/france_dmc.dds"
+	}
+}
+texticon = {
+	icon = vi431
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/trans_iranian_railway.dds"
+	}
+}
+texticon = {
+	icon = vi432
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/internal_colonization.dds"
+	}
+}
+texticon = {
+	icon = vi433
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/multicultural.dds"
+	}
+}
+texticon = {
+	icon = vi434
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/allatini_mills.dds"
+	}
+}
+texticon = {
+	icon = vi435
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_wadia_shipbuilders.dds"
+	}
+}
+texticon = {
+	icon = vi436
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/chinese_foochow_arsenal.dds"
+	}
+}
+texticon = {
+	icon = vi437
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/social_hierarchy_enforced.dds"
+	}
+}
+texticon = {
+	icon = vi438
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/debt_slavery.dds"
+	}
+}
+texticon = {
+	icon = vi439
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/serfdom.dds"
+	}
+}
+texticon = {
+	icon = vi440
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/tenant_farmers.dds"
+	}
+}
+texticon = {
+	icon = vi441
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/social_hierarchy_codified.dds"
+	}
+}
+texticon = {
+	icon = vi442
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/manorialism.dds"
+	}
+}
+texticon = {
+	icon = vi443
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/local_police.dds"
+	}
+}
+texticon = {
+	icon = vi444
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_russian_american_company.dds"
+	}
+}
+texticon = {
+	icon = vi445
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/spain_la_espana_industrial.dds"
+	}
+}
+texticon = {
+	icon = vi446
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/german_basf.dds"
+	}
+}
+texticon = {
+	icon = vi447
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ericsson.dds"
+	}
+}
+texticon = {
+	icon = vi448
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_ferranti_ltd.dds"
+	}
+}
+texticon = {
+	icon = vi449
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/american_general_electric.dds"
+	}
+}
+texticon = {
+	icon = vi450
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_maschinenfabrik_oerlikon.dds"
+	}
+}
+texticon = {
+	icon = vi451
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_sociedad_espanola_de_construccion_naval.dds"
+	}
+}
+texticon = {
+	icon = vi452
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/american_standard_oil.dds"
+	}
+}
+texticon = {
+	icon = vi453
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/william_sandford_limited.dds"
+	}
+}
+texticon = {
+	icon = vi454
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/france_compagnie_des_mines_danzin.dds"
+	}
+}
+texticon = {
+	icon = vi455
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/german_krupp.dds"
+	}
+}
+texticon = {
+	icon = vi456
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ilva.dds"
+	}
+}
+texticon = {
+	icon = vi457
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/kouppas.dds"
+	}
+}
+texticon = {
+	icon = vi458
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/mavag.dds"
+	}
+}
+texticon = {
+	icon = vi459
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/russian_new_russia_company.dds"
+	}
+}
+texticon = {
+	icon = vi460
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/john_cockerill.dds"
+	}
+}
+texticon = {
+	icon = vi461
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_uzinele_de_fier_si_domeniile_resita.dds"
+	}
+}
+texticon = {
+	icon = vi462
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/fundidora_monterrey.dds"
+	}
+}
+texticon = {
+	icon = vi463
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/galician_carpathian_oil.dds"
+	}
+}
+texticon = {
+	icon = vi464
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/hanseong_jeongi_hoesa.dds"
+	}
+}
+texticon = {
+	icon = vi465
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_oesterreichisch_alpine_montangesellschaft.dds"
+	}
+}
+texticon = {
+	icon = vi466
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_bacardi.dds"
+	}
+}
+texticon = {
+	icon = vi467
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_violent_suppression.dds"
+	}
+}
+texticon = {
+	icon = vi468
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_kharitonenko_i_sin.dds"
+	}
+}
+texticon = {
+	icon = vi469
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/ocean_domination.dds"
+	}
+}
+texticon = {
+	icon = vi470
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/torpedos.dds"
+	}
+}
+texticon = {
+	icon = vi471
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/national_iranian_oil_company.dds"
+	}
+}
+texticon = {
+	icon = vi472
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/ig_trait_icons/tax_avoidance.dds"
+	}
+}
+texticon = {
+	icon = vi473
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/agrarianism.dds"
+	}
+}
+texticon = {
+	icon = vi474
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_enlistment_efforts.dds"
+	}
+}
+texticon = {
+	icon = vi475
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/revolutionary_guard.dds"
+	}
+}
+texticon = {
+	icon = vi476
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/expert_colonial_administrator.dds"
+	}
+}
+texticon = {
+	icon = vi477
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/experienced_colonial_administrator.dds"
+	}
+}
+texticon = {
+	icon = vi478
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/basic_colonial_administrator.dds"
+	}
+}
+texticon = {
+	icon = vi479
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/mozambique_companhia_de_mocambique.dds"
+	}
+}
+texticon = {
+	icon = vi480
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/chile_csav.dds"
+	}
+}
+texticon = {
+	icon = vi481
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/maatschappij.dds"
+	}
+}
+texticon = {
+	icon = vi482
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_colonial_plantations_2.dds"
+	}
+}
+texticon = {
+	icon = vi483
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/historical_west_ural_petroleum_company_limited.dds"
+	}
+}
+texticon = {
+	icon = vi484
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/venezuela_caribbean_petroleum_company.dds"
+	}
+}
+texticon = {
+	icon = vi485
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/el_aguila.dds"
+	}
+}
+texticon = {
+	icon = vi486
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_united_tobacco_factories.dds"
+	}
+}
+texticon = {
+	icon = vi487
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/resources_ore.dds"
+	}
+}
+texticon = {
+	icon = vi488
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_siam_electrical_company_limited.dds"
+	}
+}
+texticon = {
+	icon = vi489
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_bengal_coal_company.dds"
+	}
+}
+texticon = {
+	icon = vi490
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/bolivia_compania_estanifera_de_llallagua.dds"
+	}
+}
+texticon = {
+	icon = vi491
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_malaxa.dds"
+	}
+}
+texticon = {
+	icon = vi492
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsubishi.dds"
+	}
+}
+texticon = {
+	icon = vi493
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/average_damage_navy.dds"
+	}
+}
+texticon = {
+	icon = vi494
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_stabilimento_tecnico_di_fiume.dds"
+	}
+}
+texticon = {
+	icon = vi495
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_shipyards.dds"
+	}
+}
+texticon = {
+	icon = vi496
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/paddle_steamer.dds"
+	}
+}
+texticon = {
+	icon = vi497
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/german_schichau.dds"
+	}
+}
+texticon = {
+	icon = vi498
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/france_forges_et_chantiers_de_la_méditerranée.dds"
+	}
+}
+texticon = {
+	icon = vi499
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/götaverken.dds"
+	}
+}
+texticon = {
+	icon = vi500
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/american_william_and_sons.dds"
+	}
+}
+texticon = {
+	icon = vi501
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/council_republic.dds"
+	}
+}
+texticon = {
+	icon = vi502
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/universal_suffrage.dds"
+	}
+}
+texticon = {
+	icon = vi503
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/decree/decree_encourage_resource_industry.dds"
+	}
+}
+texticon = {
+	icon = vi504
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/lkab.dds"
+	}
+}
+texticon = {
+	icon = vi505
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/parliamentary_republic.dds"
+	}
+}
+texticon = {
+	icon = vi506
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/historical_perskhlopok.dds"
+	}
+}
+texticon = {
+	icon = vi507
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/flamethrowers.dds"
+	}
+}
+texticon = {
+	icon = vi508
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/field_hospitals.dds"
+	}
+}
+texticon = {
+	icon = vi509
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/basic_medical_aid.dds"
+	}
+}
+texticon = {
+	icon = vi510
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/chemical_weapons.dds"
+	}
+}
+texticon = {
+	icon = vi511
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/multilateral_alliances.dds"
+	}
+}
+texticon = {
+	icon = vi512
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_broken_hill_proprietary_company.dds"
+	}
+}
+texticon = {
+	icon = vi513
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/anglo_persian_oil_company.dds"
+	}
+}
+texticon = {
+	icon = vi514
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/romania_steaua_romana.dds"
+	}
+}
+texticon = {
+	icon = vi515
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/tropical_climate.dds"
+	}
+}
+texticon = {
+	icon = vi516
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_tokyo_electric_light_company.dds"
+	}
+}
+texticon = {
+	icon = vi517
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/cooperative_ownership.dds"
+	}
+}
+texticon = {
+	icon = vi518
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/interventionism.dds"
+	}
+}
+texticon = {
+	icon = vi519
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/closed_borders.dds"
+	}
+}
+texticon = {
+	icon = vi520
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/protectionism.dds"
+	}
+}
+texticon = {
+	icon = vi521
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/no_migration_controls.dds"
+	}
+}
+texticon = {
+	icon = vi522
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/flamethrowers.dds"
+	}
+}
+texticon = {
+	icon = vi523
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/handcranked_machine_gun.dds"
+	}
+}
+texticon = {
+	icon = vi524
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/stormtroopers.dds"
+	}
+}
+texticon = {
+	icon = vi525
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/defense_in_depth_specialist.dds"
+	}
+}
+texticon = {
+	icon = vi526
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/trench_rat.dds"
+	}
+}
+texticon = {
+	icon = vi527
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/motorized_reconaissance.dds"
+	}
+}
+texticon = {
+	icon = vi528
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/merchant_fleet.dds"
+	}
+}
+texticon = {
+	icon = vi529
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ap_moller.dds"
+	}
+}
+texticon = {
+	icon = vi530
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/gb_eic.dds"
+	}
+}
+texticon = {
+	icon = vi531
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_aker_mek.dds"
+	}
+}
+texticon = {
+	icon = vi532
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/stt.dds"
+	}
+}
+texticon = {
+	icon = vi533
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/brazil_estaleiro_maua.dds"
+	}
+}
+texticon = {
+	icon = vi534
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/factory_councils.dds"
+	}
+}
+texticon = {
+	icon = vi535
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/communal_administration.dds"
+	}
+}
+texticon = {
+	icon = vi536
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/consumption_based_taxation.dds"
+	}
+}
+texticon = {
+	icon = vi537
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/crownland_diets.dds"
+	}
+}
+texticon = {
+	icon = vi538
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/hereditary_bureaucrats.dds"
+	}
+}
+texticon = {
+	icon = vi539
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/military_bureaucrats.dds"
+	}
+}
+texticon = {
+	icon = vi540
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/urbanization.dds"
+	}
+}
+texticon = {
+	icon = vi541
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/elevator.dds"
+	}
+}
+texticon = {
+	icon = vi542
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/india_great_indian_peninsula_railway.dds"
+	}
+}
+texticon = {
+	icon = vi543
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/modern_sewerage.dds"
+	}
+}
+texticon = {
+	icon = vi544
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/steel_frame_buildings.dds"
+	}
+}
+texticon = {
+	icon = vi545
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/urban_planning.dds"
+	}
+}
+texticon = {
+	icon = vi546
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/brazil_kablin_irmaos_and_cia.dds"
+	}
+}
+texticon = {
+	icon = vi547
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_forestry.dds"
+	}
+}
+texticon = {
+	icon = vi548
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_calcutta_electric.dds"
+	}
+}
+texticon = {
+	icon = vi549
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/venezuela_c_a_la_electricidad_de_caracas.dds"
+	}
+}
+texticon = {
+	icon = vi550
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_agriculture_2.dds"
+	}
+}
+texticon = {
+	icon = vi551
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/brazil_amadeo_rossi.dds"
+	}
+}
+texticon = {
+	icon = vi552
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/denmark_chr_hansens_teknisk_kemiske_laboratorium.dds"
+	}
+}
+texticon = {
+	icon = vi553
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_klanicko_drustvo.dds"
+	}
+}
+texticon = {
+	icon = vi554
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/company_basic_agriculture_1.dds"
+	}
+}
+texticon = {
+	icon = vi555
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/argentina_cordoba_cenral_railway.dds"
+	}
+}
+texticon = {
+	icon = vi556
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_imperial_ethiopian_railways.dds"
+	}
+}
+texticon = {
+	icon = vi557
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/private_health_insurance.dds"
+	}
+}
+texticon = {
+	icon = vi558
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_madura_mills.dds"
+	}
+}
+texticon = {
+	icon = vi559
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/surveyor.dds"
+	}
+}
+texticon = {
+	icon = vi560
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_steel_brothers_and_co.dds"
+	}
+}
+texticon = {
+	icon = vi561
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/gb_jp_coats.dds"
+	}
+}
+texticon = {
+	icon = vi562
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_erste_brunner.dds"
+	}
+}
+texticon = {
+	icon = vi563
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_fabrics.dds"
+	}
+}
+texticon = {
+	icon = vi564
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_lee_wilson.dds"
+	}
+}
+texticon = {
+	icon = vi565
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/hbc.dds"
+	}
+}
+texticon = {
+	icon = vi566
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/polish_ursus.dds"
+	}
+}
+texticon = {
+	icon = vi567
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mantetsu.dds"
+	}
+}
+texticon = {
+	icon = vi568
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_kreenholmi_manufaktuur.dds"
+	}
+}
+texticon = {
+	icon = vi569
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ottoman_tobacco_regie.dds"
+	}
+}
+texticon = {
+	icon = vi570
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_getzner_mutter.dds"
+	}
+}
+texticon = {
+	icon = vi571
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/engineer.dds"
+	}
+}
+texticon = {
+	icon = vi572
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/gb_armstrong_whitworth.dds"
+	}
+}
+texticon = {
+	icon = vi573
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/imperial_arsenal.dds"
+	}
+}
+texticon = {
+	icon = vi574
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/armor_navy.dds"
+	}
+}
+texticon = {
+	icon = vi575
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/guild_system.dds"
+	}
+}
+texticon = {
+	icon = vi576
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/postal_savings.dds"
+	}
+}
+texticon = {
+	icon = vi577
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/bat.dds"
+	}
+}
+texticon = {
+	icon = vi578
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_munitions.dds"
+	}
+}
+texticon = {
+	icon = vi579
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/corporatized_unions.dds"
+	}
+}
+texticon = {
+	icon = vi580
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/brazil_companhia_fiacai_e_tecidos_de_pernambuco.dds"
+	}
+}
+texticon = {
+	icon = vi581
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_maslosoyuz.dds"
+	}
+}
+texticon = {
+	icon = vi582
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_dobrushskaya_pische_bumazhnaya_fabrika.dds"
+	}
+}
+texticon = {
+	icon = vi583
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/electrical_telegraph.dds"
+	}
+}
+texticon = {
+	icon = vi584
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/historical_moscow_irrigation_company.dds"
+	}
+}
+texticon = {
+	icon = vi585
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/accuracy.dds"
+	}
+}
+texticon = {
+	icon = vi586
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/child_labor_allowed.dds"
+	}
+}
+texticon = {
+	icon = vi587
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/restricted_child_labor.dds"
+	}
+}
+texticon = {
+	icon = vi588
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/spain_duro_y_compania.dds"
+	}
+}
+texticon = {
+	icon = vi589
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/brazil_fundicao_ipanema.dds"
+	}
+}
+texticon = {
+	icon = vi590
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/russian_izhevsk_arms_plant.dds"
+	}
+}
+texticon = {
+	icon = vi591
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/cotton_gin.dds"
+	}
+}
+texticon = {
+	icon = vi592
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/tashkent_railroad.dds"
+	}
+}
+texticon = {
+	icon = vi593
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_bombay_dyeing.dds"
+	}
+}
+texticon = {
+	icon = vi594
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/resources_whales.dds"
+	}
+}
+texticon = {
+	icon = vi595
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/german_siemens_halske.dds"
+	}
+}
+texticon = {
+	icon = vi596
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_electrics.dds"
+	}
+}
+texticon = {
+	icon = vi597
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_metal_mining.dds"
+	}
+}
+texticon = {
+	icon = vi598
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/total_separation.dds"
+	}
+}
+texticon = {
+	icon = vi599
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/elected_bureaucrats.dds"
+	}
+}
+texticon = {
+	icon = vi600
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/argentina_bunge_y_born.dds"
+	}
+}
+texticon = {
+	icon = vi601
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/analytical_philosophy.dds"
+	}
+}
+texticon = {
+	icon = vi602
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/ip2_bombay_burmah_trading.dds"
+	}
+}
+texticon = {
+	icon = vi603
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/wage_controls.dds"
+	}
+}
+texticon = {
+	icon = vi604
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/worker_protections.dds"
+	}
+}
+texticon = {
+	icon = vi605
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/american_ford.dds"
+	}
+}
+texticon = {
+	icon = vi606
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/polish_lilpop.dds"
+	}
+}
+texticon = {
+	icon = vi607
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/truck_transport.dds"
+	}
+}
+texticon = {
+	icon = vi608
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/rail_transport.dds"
+	}
+}
+texticon = {
+	icon = vi609
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/german_kpev.dds"
+	}
+}
+texticon = {
+	icon = vi610
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_motors.dds"
+	}
+}
+texticon = {
+	icon = vi611
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/rationalism.dds"
+	}
+}
+texticon = {
+	icon = vi612
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/academia.dds"
+	}
+}
+texticon = {
+	icon = vi613
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/egalitarianism.dds"
+	}
+}
+texticon = {
+	icon = vi614
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/labor_movement.dds"
+	}
+}
+texticon = {
+	icon = vi615
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/socialism.dds"
+	}
+}
+texticon = {
+	icon = vi616
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/resupply_commander.dds"
+	}
+}
+texticon = {
+	icon = vi617
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_chemicals.dds"
+	}
+}
+texticon = {
+	icon = vi618
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/nco_training.dds"
+	}
+}
+texticon = {
+	icon = vi619
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/mercantilism.dds"
+	}
+}
+texticon = {
+	icon = vi620
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/thailand_b_grimm.dds"
+	}
+}
+texticon = {
+	icon = vi621
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/finland_nokia.dds"
+	}
+}
+texticon = {
+	icon = vi622
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/vineyard.dds"
+	}
+}
+texticon = {
+	icon = vi623
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/antibiotics.dds"
+	}
+}
+texticon = {
+	icon = vi624
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/malaria_prevention.dds"
+	}
+}
+texticon = {
+	icon = vi625
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/medical_degrees.dds"
+	}
+}
+texticon = {
+	icon = vi626
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/pharmaceuticals.dds"
+	}
+}
+texticon = {
+	icon = vi627
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/quinine.dds"
+	}
+}
+texticon = {
+	icon = vi628
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/compulsory_primary_school.dds"
+	}
+}
+texticon = {
+	icon = vi629
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/dialectics.dds"
+	}
+}
+texticon = {
+	icon = vi630
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/democracy.dds"
+	}
+}
+texticon = {
+	icon = vi631
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/feminism.dds"
+	}
+}
+texticon = {
+	icon = vi632
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/human_rights.dds"
+	}
+}
+texticon = {
+	icon = vi633
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/historical_serkat_e_eslamiya.dds"
+	}
+}
+texticon = {
+	icon = vi634
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/waterfall.dds"
+	}
+}
+texticon = {
+	icon = vi635
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/colonial_resettlement.dds"
+	}
+}
+texticon = {
+	icon = vi636
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/frontier_colonization.dds"
+	}
+}
+texticon = {
+	icon = vi637
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/freeholders.dds"
+	}
+}
+texticon = {
+	icon = vi638
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/skoda.dds"
+	}
+}
+texticon = {
+	icon = vi639
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/aerial_reconaissance.dds"
+	}
+}
+texticon = {
+	icon = vi640
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/balloon_recon.dds"
+	}
+}
+texticon = {
+	icon = vi641
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/shift_work.dds"
+	}
+}
+texticon = {
+	icon = vi642
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/mechanized_workshops.dds"
+	}
+}
+texticon = {
+	icon = vi643
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/collectivized_agriculture.dds"
+	}
+}
+texticon = {
+	icon = vi644
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/sericulture.dds"
+	}
+}
+texticon = {
+	icon = vi645
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/forest_commander.dds"
+	}
+}
+texticon = {
+	icon = vi646
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/mountain_commander.dds"
+	}
+}
+texticon = {
+	icon = vi647
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/jeune_ecole.dds"
+	}
+}
+texticon = {
+	icon = vi648
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/battlefleet_tactics.dds"
+	}
+}
+texticon = {
+	icon = vi649
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/power_of_the_purse.dds"
+	}
+}
+texticon = {
+	icon = vi650
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/sea_lane_strategies.dds"
+	}
+}
+texticon = {
+	icon = vi651
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/colonization.dds"
+	}
+}
+texticon = {
+	icon = vi652
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/civilizing_mission.dds"
+	}
+}
+texticon = {
+	icon = vi653
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/bureaucracy.dds"
+	}
+}
+texticon = {
+	icon = vi654
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/law_enforcement.dds"
+	}
+}
+texticon = {
+	icon = vi655
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/france_société_mokta_el_hadid.dds"
+	}
+}
+texticon = {
+	icon = vi656
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/malaria.dds"
+	}
+}
+texticon = {
+	icon = vi657
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/severe_malaria.dds"
+	}
+}
+texticon = {
+	icon = vi658
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/poor_laws.dds"
+	}
+}
+texticon = {
+	icon = vi659
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/mobilization_options/machinegunners.dds"
+	}
+}
+texticon = {
+	icon = vi660
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/military_drill.dds"
+	}
+}
+texticon = {
+	icon = vi661
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/basic_mineral_mining.dds"
+	}
+}
+texticon = {
+	icon = vi662
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/state_trait_icons/turquoise.dds"
+	}
+}
+texticon = {
+	icon = vi663
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/no_colonial_affairs.dds"
+	}
+}
+texticon = {
+	icon = vi664
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/social_hierarchy_not_enforced.dds"
+	}
+}
+texticon = {
+	icon = vi665
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/commercial_agriculture.dds"
+	}
+}
+texticon = {
+	icon = vi666
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/migration_controls.dds"
+	}
+}
+texticon = {
+	icon = vi667
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/dynamite.dds"
+	}
+}
+texticon = {
+	icon = vi668
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/nitroglycerin.dds"
+	}
+}
+texticon = {
+	icon = vi669
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/military_icons/navy_icons/supplies_navy.dds"
+	}
+}
+texticon = {
+	icon = vi670
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/drydock_repairs.dds"
+	}
+}
+texticon = {
+	icon = vi671
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/company_icons/historical_company_icons/company_tabachnaya_manufaktura_leyba_shereshevskogo.dds"
+	}
+}
+texticon = {
+	icon = vi672
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/diplomatic_interest.dds"
+	}
+}
+texticon = {
+	icon = vi673
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/law_icons/affirmative_action.dds"
+	}
+}
+texticon = {
+	icon = vi674
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/arc_welding.dds"
+	}
+}
+texticon = {
+	icon = vi675
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/concrete_dockyards.dds"
+	}
+}
+texticon = {
+	icon = vi676
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/military_statistics.dds"
+	}
+}
+texticon = {
+	icon = vi677
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/gantry_crane.dds"
+	}
+}
+texticon = {
+	icon = vi678
+	iconsize = {
+		size = { 30 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/invention_icons/paved_roads.dds"
+	}
+}
+texticon = {
+	icon = vi679
+	iconsize = {
+		size = { 23 30 }
+		offset = { 0 9 }
+		fontsize = 18
+		texture = "gfx/interface/icons/character_trait_icons/plains_commander.dds"
+	}
+}

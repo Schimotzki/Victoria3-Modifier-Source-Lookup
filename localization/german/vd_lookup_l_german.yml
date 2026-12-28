@@ -1,0 +1,51 @@
+﻿l_german:
+ # CMF Sidebar Button (DO NOT define bare `vd_lookup_sidebar_button:` key — Scope.GetFlagName localizes it!)
+ vd_lookup_sidebar_button_desc: "Modifikatoren"
+ vd_lookup_sidebar_button_tooltip: "Modifikator-Quellensuche öffnen (Tastenkürzel: V)"
+
+ # Window & Filter UI
+ vd_lookup_window_title: "Modifikator-Quellensuche"
+ vd_lookup_metrics_header: "Kennzahlen"
+ vd_lookup_cat_pinned: "Häufig"
+ vd_lookup_cat_all: "Alle"
+ vd_lookup_cat_country: "Land"
+ vd_lookup_cat_economy: "Wirtschaft"
+ vd_lookup_cat_pop: "Pops"
+ vd_lookup_cat_military: "Militär"
+ vd_lookup_dir_all: "Alle"
+ vd_lookup_dir_pos: "#P Bonus#!"
+ vd_lookup_dir_neg: "#N Malus#!"
+ vd_lookup_only_owned: "#P Aktiv / Erf.#!"
+ vd_lookup_only_owned_tooltip: "Nur aktuell aktive Gesetze und bereits erforschte Techniken anzeigen"
+ vd_lookup_filter_all: "Alle"
+ vd_lookup_filter_law: "Gesetze"
+ vd_lookup_filter_tech: "Technik"
+ vd_lookup_filter_company: "Kompanien"
+ vd_lookup_filter_ig_trait: "IG-Eig."
+ vd_lookup_filter_state_trait: "Staatseig."
+ vd_lookup_filter_char_trait: "Charakter"
+ vd_lookup_filter_static_mod: "Statisch"
+ vd_lookup_filter_other: "Erlass/Mil."
+
+ # Source Type Tags
+ vd_lookup_tag_law: "Gesetz"
+ vd_lookup_tag_tech: "Technik"
+ vd_lookup_tag_company: "Kompanie"
+ vd_lookup_tag_ig_trait: "IG-Eig."
+ vd_lookup_tag_state_trait: "Staat"
+ vd_lookup_tag_char_trait: "Charakter"
+ vd_lookup_tag_static_mod: "Statisch"
+ vd_lookup_tag_decree: "Erlass"
+ vd_lookup_tag_mob: "Mobilis."
+ vd_lookup_tag_ship: "Schiffsmod"
+ vd_lookup_tag_other: "Sonstiges"
+
+ # Live Player Status Badges
+ vd_lookup_badge_law_active: "#P Aktiv#!"
+ vd_lookup_badge_tech_done: "#P Erforscht#!"
+
+ # Table Column Headers
+ vd_lookup_col_source: "Quelle"
+ vd_lookup_col_name: "Name"
+ vd_lookup_col_value: "Wert"
+ vd_lookup_col_cond: "Bedingung / Kontext"

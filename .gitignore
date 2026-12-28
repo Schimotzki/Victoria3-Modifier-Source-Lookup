@@ -1,0 +1,22 @@
+# Raw uncompressed local screenshots (Steam-ready compressed JPGs are tracked under screenshots/)
+1.png
+2.png
+3.png
+4.png
+
+# Build archives
+dist/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+*~

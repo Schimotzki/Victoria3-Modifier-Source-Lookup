@@ -1,0 +1,1 @@
+﻿gui/vd_lookup_window.gui = vd_lookup_root

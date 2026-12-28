@@ -1,0 +1,51 @@
+﻿l_japanese:
+ # CMF Sidebar Button (DO NOT define bare `vd_lookup_sidebar_button:` key — Scope.GetFlagName localizes it!)
+ vd_lookup_sidebar_button_desc: "補正逆引き"
+ vd_lookup_sidebar_button_tooltip: "補正ソース逆引きパネルを開く（ショートカット：V）"
+
+ # Window & Filter UI
+ vd_lookup_window_title: "補正ソース逆引きパネル"
+ vd_lookup_metrics_header: "指標一覧"
+ vd_lookup_cat_pinned: "よく使う"
+ vd_lookup_cat_all: "すべて"
+ vd_lookup_cat_country: "国"
+ vd_lookup_cat_economy: "経済"
+ vd_lookup_cat_pop: "POP"
+ vd_lookup_cat_military: "軍事"
+ vd_lookup_dir_all: "すべて"
+ vd_lookup_dir_pos: "#P プラス#!"
+ vd_lookup_dir_neg: "#N マイナス#!"
+ vd_lookup_only_owned: "#P 有効・研究済#!"
+ vd_lookup_only_owned_tooltip: "自国で現在有効な法律と研究済みの技術のみを表示"
+ vd_lookup_filter_all: "すべて"
+ vd_lookup_filter_law: "法律"
+ vd_lookup_filter_tech: "技術"
+ vd_lookup_filter_company: "企業"
+ vd_lookup_filter_ig_trait: "利益集団"
+ vd_lookup_filter_state_trait: "州特性"
+ vd_lookup_filter_char_trait: "人物特性"
+ vd_lookup_filter_static_mod: "静的補正"
+ vd_lookup_filter_other: "布告/軍事"
+
+ # Source Type Tags
+ vd_lookup_tag_law: "法律"
+ vd_lookup_tag_tech: "技術"
+ vd_lookup_tag_company: "企業"
+ vd_lookup_tag_ig_trait: "利益集団"
+ vd_lookup_tag_state_trait: "州特性"
+ vd_lookup_tag_char_trait: "人物特性"
+ vd_lookup_tag_static_mod: "静的補正"
+ vd_lookup_tag_decree: "布告"
+ vd_lookup_tag_mob: "動員"
+ vd_lookup_tag_ship: "艦船改修"
+ vd_lookup_tag_other: "その他"
+
+ # Live Player Status Badges
+ vd_lookup_badge_law_active: "#P 有効#!"
+ vd_lookup_badge_tech_done: "#P 研究済み#!"
+
+ # Table Column Headers
+ vd_lookup_col_source: "種別"
+ vd_lookup_col_name: "名称"
+ vd_lookup_col_value: "数値"
+ vd_lookup_col_cond: "条件・説明"

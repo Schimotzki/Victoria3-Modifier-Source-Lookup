@@ -1,0 +1,24 @@
+{
+  "name": "Vic3database.org: Modifier Source Lookup",
+  "id": "com.vic3database.modifier_lookup",
+  "version": "1.1.0",
+  "picture": "thumbnail.png",
+  "supported_game_version": "1.15.*",
+  "short_description": "In-game modifier source lookup panel for Victoria 3 (1.15.3), based on Vic3database.org. Covers 597 metrics and 7,107 vanilla sources in all 11 official languages with live active law and researched tech markers. Requires CMF.",
+  "tags": [
+    "Utilities",
+    "Interface",
+    "1.15"
+  ],
+  "relationships": [
+    {
+      "id": "com.github.Victoria-3-Modding-Co-op.Community-Mod-Framework",
+      "type": "dependency",
+      "compatible": true,
+      "version": "*"
+    }
+  ],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}

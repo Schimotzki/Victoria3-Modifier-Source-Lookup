@@ -1,0 +1,33 @@
+﻿vd_lookup_sidebar_button = {
+	scope = country
+
+	is_shown = {
+		is_player = yes
+	}
+
+	is_valid = {
+		is_player = yes
+	}
+
+	effect = {}
+}
+
+vd_lookup_register_sidebar_sgui = {
+	scope = none
+
+	is_shown = {
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = custom_button_list_flag
+				target = flag:vd_lookup_sidebar_button
+			}
+		}
+	}
+
+	effect = {
+		add_to_global_variable_list = {
+			name = custom_button_list_flag
+			target = flag:vd_lookup_sidebar_button
+		}
+	}
+}

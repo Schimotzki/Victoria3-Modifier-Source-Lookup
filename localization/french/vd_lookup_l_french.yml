@@ -1,0 +1,51 @@
+﻿l_french:
+ # CMF Sidebar Button (DO NOT define bare `vd_lookup_sidebar_button:` key — Scope.GetFlagName localizes it!)
+ vd_lookup_sidebar_button_desc: "Modificateurs"
+ vd_lookup_sidebar_button_tooltip: "Ouvrir la recherche des sources de modificateurs (Raccourci : V)"
+
+ # Window & Filter UI
+ vd_lookup_window_title: "Recherche de sources de modificateurs"
+ vd_lookup_metrics_header: "Indicateurs"
+ vd_lookup_cat_pinned: "Courants"
+ vd_lookup_cat_all: "Tous"
+ vd_lookup_cat_country: "Pays"
+ vd_lookup_cat_economy: "Économie"
+ vd_lookup_cat_pop: "Pops"
+ vd_lookup_cat_military: "Militaire"
+ vd_lookup_dir_all: "Tous"
+ vd_lookup_dir_pos: "#P Bonus#!"
+ vd_lookup_dir_neg: "#N Malus#!"
+ vd_lookup_only_owned: "#P Actif / Rech.#!"
+ vd_lookup_only_owned_tooltip: "Afficher uniquement les lois actives et les technologies déjà recherchées"
+ vd_lookup_filter_all: "Tous"
+ vd_lookup_filter_law: "Lois"
+ vd_lookup_filter_tech: "Techs"
+ vd_lookup_filter_company: "Compagnies"
+ vd_lookup_filter_ig_trait: "Traits GI"
+ vd_lookup_filter_state_trait: "Traits État"
+ vd_lookup_filter_char_trait: "Persos"
+ vd_lookup_filter_static_mod: "Statiques"
+ vd_lookup_filter_other: "Décrets/Mil."
+
+ # Source Type Tags
+ vd_lookup_tag_law: "Loi"
+ vd_lookup_tag_tech: "Tech"
+ vd_lookup_tag_company: "Compagnie"
+ vd_lookup_tag_ig_trait: "Trait GI"
+ vd_lookup_tag_state_trait: "État"
+ vd_lookup_tag_char_trait: "Perso"
+ vd_lookup_tag_static_mod: "Statique"
+ vd_lookup_tag_decree: "Décret"
+ vd_lookup_tag_mob: "Mobilis."
+ vd_lookup_tag_ship: "Navire"
+ vd_lookup_tag_other: "Autre"
+
+ # Live Player Status Badges
+ vd_lookup_badge_law_active: "#P Actif#!"
+ vd_lookup_badge_tech_done: "#P Recherché#!"
+
+ # Table Column Headers
+ vd_lookup_col_source: "Source"
+ vd_lookup_col_name: "Nom"
+ vd_lookup_col_value: "Valeur"
+ vd_lookup_col_cond: "Condition / Contexte"

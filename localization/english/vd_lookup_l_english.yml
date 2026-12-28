@@ -1,0 +1,51 @@
+﻿l_english:
+ # CMF Sidebar Button (DO NOT define bare `vd_lookup_sidebar_button:` key — Scope.GetFlagName localizes it!)
+ vd_lookup_sidebar_button_desc: "Modifier Lookup"
+ vd_lookup_sidebar_button_tooltip: "Open Modifier Source Lookup Panel (Shortcut: V)"
+
+ # Window & Filter UI
+ vd_lookup_window_title: "Modifier Source Lookup"
+ vd_lookup_metrics_header: "Metrics"
+ vd_lookup_cat_pinned: "Core"
+ vd_lookup_cat_all: "All"
+ vd_lookup_cat_country: "Country"
+ vd_lookup_cat_economy: "Economy"
+ vd_lookup_cat_pop: "Pops"
+ vd_lookup_cat_military: "Military"
+ vd_lookup_dir_all: "All"
+ vd_lookup_dir_pos: "#P Bonus#!"
+ vd_lookup_dir_neg: "#N Penalty#!"
+ vd_lookup_only_owned: "#P Active / Done#!"
+ vd_lookup_only_owned_tooltip: "Show only laws currently active and technologies already researched in your country"
+ vd_lookup_filter_all: "All"
+ vd_lookup_filter_law: "Laws"
+ vd_lookup_filter_tech: "Techs"
+ vd_lookup_filter_company: "Companies"
+ vd_lookup_filter_ig_trait: "IG Traits"
+ vd_lookup_filter_state_trait: "State Traits"
+ vd_lookup_filter_char_trait: "Char Traits"
+ vd_lookup_filter_static_mod: "Static Mods"
+ vd_lookup_filter_other: "Decrees/Mil"
+
+ # Source Type Tags
+ vd_lookup_tag_law: "Law"
+ vd_lookup_tag_tech: "Tech"
+ vd_lookup_tag_company: "Company"
+ vd_lookup_tag_ig_trait: "IG Trait"
+ vd_lookup_tag_state_trait: "State Trait"
+ vd_lookup_tag_char_trait: "Char Trait"
+ vd_lookup_tag_static_mod: "Static Mod"
+ vd_lookup_tag_decree: "Decree"
+ vd_lookup_tag_mob: "Mobilization"
+ vd_lookup_tag_ship: "Ship Mod"
+ vd_lookup_tag_other: "Other"
+
+ # Live Player Status Badges
+ vd_lookup_badge_law_active: "#P Active#!"
+ vd_lookup_badge_tech_done: "#P Researched#!"
+
+ # Table Column Headers
+ vd_lookup_col_source: "Source"
+ vd_lookup_col_name: "Name"
+ vd_lookup_col_value: "Value"
+ vd_lookup_col_cond: "Condition / Context"

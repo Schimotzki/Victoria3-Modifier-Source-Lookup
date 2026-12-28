@@ -1,0 +1,742 @@
+# Hand-written stable UI shell for Vicdata In-Game Modifier Lookup (Fullscreen Panel, v1.1 Data-Driven).
+# Zero static card bloat: both metric directory and entry list render on-demand via datamodel.
+
+widget = {
+	name = "vd_lookup_root"
+	size = { 100% 100% }
+	layer = layer_ingame_menu
+	visible = "[GetMetaPlayer.GetPlayedOrObservedCountry.IsValid]"
+
+	# Auto-register CMF sidebar button if loaded into an existing save where history/global did not run.
+	widget = {
+		size = { 0 0 }
+		visible = "[GetScriptedGui('vd_lookup_register_sidebar_sgui').IsShown(GuiScope.End)]"
+		state = {
+			name = _show
+			trigger_on_create = yes
+			on_finish = "[GetScriptedGui('vd_lookup_register_sidebar_sgui').Execute(GuiScope.End)]"
+		}
+	}
+
+	# CMF Unified Keybind (input_v -> V): toggle lookup window open/closed.
+	button = {
+		size = { 0 0 }
+		visible = "[Not(GetVariableSystem.HasValue('com_open_window', 'vd_lookup_sidebar_button'))]"
+		input_action = "input_v"
+		onclick = "[GetVariableSystem.Set('com_open_window', 'vd_lookup_sidebar_button')]"
+	}
+
+	button = {
+		size = { 0 0 }
+		visible = "[GetVariableSystem.HasValue('com_open_window', 'vd_lookup_sidebar_button')]"
+		input_action = "input_v"
+		onclick = "[GetVariableSystem.Clear('com_open_window')]"
+		onclick = "[GetVariableSystem.Clear('com_fullscreen')]"
+	}
+
+	vd_lookup_window = {}
+}
+
+types vd_lookup_types {
+	# Native Victoria 3 fullscreen panel shell (modeled on vanilla fullscreen_block_window)
+	type vd_lookup_window = widget {
+		name = "vd_lookup_window"
+		size = { 100% 100% }
+		using = clickthrough_blocker
+		visible = "[GetVariableSystem.HasValue('com_open_window', 'vd_lookup_sidebar_button')]"
+
+		# On open: populate pinned metrics + default metric on demand.
+		state = {
+			name = _show
+			alpha = 1
+			duration = 0
+			on_start = "[InformationPanelBar.ClosePanel]"
+			on_start = "[MapListPanelManager.CloseCurrentPanel]"
+			on_start = "[GetVariableSystem.Set('com_fullscreen', 'yes')]"
+			on_start = "[GetScriptedGui('vd_lookup_open_init').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+			start_sound = {
+				soundeffect = "snapshot:/Dynamic/mute_world_80"
+			}
+		}
+
+		# On close: release all temporary datamodel lists so 0 cards remain in memory or saves.
+		state = {
+			name = _hide
+			alpha = 0
+			duration = 0.2
+			using = Animation_Curve_Default
+			on_finish = "[GetVariableSystem.Clear('com_fullscreen')]"
+			on_finish = "[GetVariableSystem.Clear('vd_lookup_cat')]"
+			on_finish = "[GetVariableSystem.Clear('vd_lookup_only_owned')]"
+			on_finish = "[GetScriptedGui('vd_lookup_clear_all').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+		}
+
+		# Fullscreen background
+		background = {
+			using = default_bg
+			margin = { 40 40 }
+		}
+
+		# Native fullscreen top header decoration
+		fullscreen_top_header = {}
+
+		# Left dark fade
+		widget = {
+			size = { 50 100% }
+			parentanchor = left
+
+			background = {
+				using = dark_area
+				alpha = 0.5
+				mirror = horizontal
+
+				modify_texture = {
+					texture = "gfx/interface/masks/fade_horizontal_left_full.dds"
+					spriteType = Corneredstretched
+					spriteborder = { 0 0 }
+					blend_mode = alphamultiply
+				}
+			}
+		}
+
+		# Right dark fade
+		widget = {
+			size = { 50 100% }
+			parentanchor = right
+
+			background = {
+				using = dark_area
+				alpha = 0.5
+
+				modify_texture = {
+					texture = "gfx/interface/masks/fade_horizontal_left_full.dds"
+					spriteType = Corneredstretched
+					spriteborder = { 0 0 }
+					blend_mode = alphamultiply
+				}
+			}
+		}
+
+		# TOP FILLER: exact vanilla dark velvet backdrop behind the topbar in fullscreen mode
+		widget = {
+			size = { 100% 78 }
+
+			background = {
+				texture = "gfx/interface/main_hud/topbar_bg.dds"
+				shaderfile = "gfx/FX/pdxgui_default.shader"
+				spriteType = Corneredtiled
+				spriteborder = { 0 0 }
+				spriteborder_right = 100
+				margin_right = 100
+				texture_density = 2
+				using = hud_elements_alpha
+
+				modify_texture = {
+					texture = "gfx/interface/backgrounds/default_bg_shading.dds"
+					spriteType = Corneredstretched
+					spriteborder = { 0 0 }
+					blend_mode = overlay
+					alpha = 0.5
+				}
+				modify_texture = {
+					using = texture_velvet
+				}
+				modify_texture = {
+					using = fancy_pattern
+				}
+			}
+			icon = {
+				texture = "gfx/interface/main_hud/topbar_bg_border.dds"
+				position = { 0 -3 }
+				size = { 100% 2 }
+				spriteType = Corneredtiled
+				spriteborder = { 0 0 }
+				texture_density = 2
+				parentanchor = bottom
+				alpha = 0.06
+			}
+		}
+
+		# Main fullscreen content container
+		vbox = {
+			using = clickthrough_blocker
+			margin_top = 100
+			margin_left = 55
+			margin_right = 45
+			margin_bottom = 24
+			layoutpolicy_vertical = expanding
+			layoutpolicy_horizontal = expanding
+			spacing = 10
+
+			# Header bar with centered fancy title & close button
+			widget = {
+				size = { 0 64 }
+				layoutpolicy_horizontal = expanding
+
+				hbox = {
+					layoutpolicy_vertical = expanding
+					layoutpolicy_horizontal = expanding
+					margin = { 120 0 }
+					margin_bottom = 6
+
+					textbox = {
+						size = { 0 50 }
+						layoutpolicy_horizontal = expanding
+						fontsize_min = 16
+						using = header_font_fancy
+						using = header_font_fancy_size
+						text = "vd_lookup_window_title"
+						default_format = "#header"
+						align = center|nobaseline
+					}
+				}
+
+				close_button_large = {
+					parentanchor = top|right
+					position = { -11 12 }
+					shortcut = "close_window"
+					onclick = "[GetVariableSystem.Clear('com_open_window')]"
+					onclick = "[GetVariableSystem.Clear('com_fullscreen')]"
+				}
+			}
+
+			# Centered max-width two-column workspace (comfortable reading width on 1080p/2K/4K)
+			hbox = {
+				layoutpolicy_horizontal = expanding
+				layoutpolicy_vertical = expanding
+
+				expand = {}
+
+				hbox = {
+					layoutpolicy_horizontal = expanding
+					layoutpolicy_vertical = expanding
+					maximumsize = { 1480 -1 }
+					spacing = 18
+
+					# Left Sidebar: Metric Category Tabs (default = 常用) + Dynamic Metric Directory
+					vbox = {
+						layoutpolicy_horizontal = fixed
+						layoutpolicy_vertical = expanding
+						minimumsize = { 400 0 }
+						maximumsize = { 400 -1 }
+						spacing = 8
+						margin = { 12 12 }
+
+						background = {
+							using = entry_bg_simple
+						}
+
+						textbox = {
+							layoutpolicy_horizontal = expanding
+							size = { 0 28 }
+							text = "vd_lookup_metrics_header"
+							align = left|nobaseline
+							using = fontsize_large
+							default_format = "#header"
+						}
+
+						# 6 Category Filter Tabs: 常用 / 全部 / 国家 / 经济 / 人口 / 军事
+						hbox = {
+							layoutpolicy_horizontal = expanding
+							size = { 0 34 }
+							spacing = 3
+
+							vd_lookup_cat_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_cat', 'pinned')]"
+								onclick = "[GetScriptedGui('vd_lookup_cat_load_pinned').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								down = "[Or(Not(GetVariableSystem.Exists('vd_lookup_cat')), GetVariableSystem.HasValue('vd_lookup_cat', 'pinned'))]"
+								blockoverride "vd_lookup_cat_label" { text = "vd_lookup_cat_pinned" }
+							}
+
+							vd_lookup_cat_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_cat', 'all')]"
+								onclick = "[GetScriptedGui('vd_lookup_cat_load_all').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_cat', 'all')]"
+								blockoverride "vd_lookup_cat_label" { text = "vd_lookup_cat_all" }
+							}
+
+							vd_lookup_cat_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_cat', 'country')]"
+								onclick = "[GetScriptedGui('vd_lookup_cat_load_country').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_cat', 'country')]"
+								blockoverride "vd_lookup_cat_label" { text = "vd_lookup_cat_country" }
+							}
+
+							vd_lookup_cat_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_cat', 'economy')]"
+								onclick = "[GetScriptedGui('vd_lookup_cat_load_economy').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_cat', 'economy')]"
+								blockoverride "vd_lookup_cat_label" { text = "vd_lookup_cat_economy" }
+							}
+
+							vd_lookup_cat_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_cat', 'pop')]"
+								onclick = "[GetScriptedGui('vd_lookup_cat_load_pop').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_cat', 'pop')]"
+								blockoverride "vd_lookup_cat_label" { text = "vd_lookup_cat_pop" }
+							}
+
+							vd_lookup_cat_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_cat', 'military')]"
+								onclick = "[GetScriptedGui('vd_lookup_cat_load_military').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_cat', 'military')]"
+								blockoverride "vd_lookup_cat_label" { text = "vd_lookup_cat_military" }
+							}
+						}
+
+						scrollarea = {
+							layoutpolicy_horizontal = expanding
+							layoutpolicy_vertical = expanding
+							scrollbarpolicy_horizontal = always_off
+
+							scrollbar_vertical = {
+								using = vertical_scrollbar
+							}
+
+							scrollwidget = {
+								vbox = {
+									layoutpolicy_horizontal = expanding
+									spacing = 4
+									margin = { 4 4 }
+
+									vbox = {
+										layoutpolicy_horizontal = expanding
+										spacing = 4
+										datamodel = "[GetGlobalList('vd_lookup_metrics')]"
+
+										item = {
+											vd_lookup_metric_button = {
+												onclick = "[GetScriptedGui(Concatenate('vd_lookup_load_', Scope.GetFlagName)).Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+												down = "[EqualTo_string(GetGlobalVariable('vd_lookup_active_metric').GetFlagName, Scope.GetFlagName)]"
+												blockoverride "vd_lookup_metric_label" {
+													text = "[Localize(Concatenate(Scope.GetFlagName, '_lbl'))]"
+												}
+											}
+										}
+									}
+
+									expand = {}
+								}
+							}
+						}
+					}
+
+					# Right Area: Active Metric Header + Direction Toggle + Source Filter Bar + Dynamic Card List
+					vbox = {
+						layoutpolicy_horizontal = expanding
+						layoutpolicy_vertical = expanding
+						spacing = 8
+
+						# Top Row: Active Metric Title Banner (left) + Direction Filter (全部/增益/惩罚, right)
+						hbox = {
+							layoutpolicy_horizontal = expanding
+							size = { 0 38 }
+							spacing = 10
+
+							# Single dynamic active metric banner (replaces 597 static banners)
+							widget = {
+								layoutpolicy_horizontal = expanding
+								size = { 0 38 }
+
+								vd_lookup_active_metric_banner = {
+									visible = "[GetGlobalVariable('vd_lookup_active_metric').IsSet]"
+									blockoverride "vd_lookup_active_title" {
+										text = "[Localize(Concatenate(GetGlobalVariable('vd_lookup_active_metric').GetFlagName, '_lbl'))]"
+									}
+									blockoverride "vd_lookup_active_key" {
+										text = "[Localize(Concatenate(GetGlobalVariable('vd_lookup_active_metric').GetFlagName, '_key'))]"
+									}
+								}
+							}
+
+							# Live owned toggle: only show currently active laws & researched technologies
+							button = {
+								using = default_button
+								layoutpolicy_horizontal = fixed
+								size = { 132 34 }
+								onclick = "[GetVariableSystem.Toggle('vd_lookup_only_owned')]"
+								down = "[GetVariableSystem.Exists('vd_lookup_only_owned')]"
+								tooltip = "vd_lookup_only_owned_tooltip"
+
+								textbox = {
+									parentanchor = center
+									size = { 100% 24 }
+									margin = { 6 0 }
+									align = center|nobaseline
+									elide = right
+									using = fontsize_small
+									text = "vd_lookup_only_owned"
+								}
+							}
+
+							# Direction filter: 全部 / 增益 / 惩罚 (fixed-width widget wrapper so hbox never collapses)
+							widget = {
+								layoutpolicy_horizontal = fixed
+								size = { 216 34 }
+
+								hbox = {
+									size = { 100% 100% }
+									spacing = 4
+
+									vd_lookup_dir_button = {
+										onclick = "[GetVariableSystem.Set('vd_lookup_dir', 'all')]"
+										down = "[Or(Not(GetVariableSystem.Exists('vd_lookup_dir')), GetVariableSystem.HasValue('vd_lookup_dir', 'all'))]"
+										blockoverride "vd_lookup_dir_label" { text = "vd_lookup_dir_all" }
+									}
+
+									vd_lookup_dir_button = {
+										onclick = "[GetVariableSystem.Set('vd_lookup_dir', 'pos')]"
+										down = "[GetVariableSystem.HasValue('vd_lookup_dir', 'pos')]"
+										blockoverride "vd_lookup_dir_label" { text = "vd_lookup_dir_pos" }
+									}
+
+									vd_lookup_dir_button = {
+										onclick = "[GetVariableSystem.Set('vd_lookup_dir', 'neg')]"
+										down = "[GetVariableSystem.HasValue('vd_lookup_dir', 'neg')]"
+										blockoverride "vd_lookup_dir_label" { text = "vd_lookup_dir_neg" }
+									}
+								}
+							}
+						}
+
+						# Source Type Filter Bar (9 buttons covering all 10 sources)
+						hbox = {
+							layoutpolicy_horizontal = expanding
+							size = { 0 38 }
+							spacing = 5
+
+							vd_lookup_filter_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_source_filter', 'all')]"
+								down = "[Or(Not(GetVariableSystem.Exists('vd_lookup_source_filter')), GetVariableSystem.HasValue('vd_lookup_source_filter', 'all'))]"
+								blockoverride "vd_lookup_filter_label" { text = "vd_lookup_filter_all" }
+							}
+
+							vd_lookup_filter_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_source_filter', 'law')]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_source_filter', 'law')]"
+								blockoverride "vd_lookup_filter_label" { text = "vd_lookup_filter_law" }
+							}
+
+							vd_lookup_filter_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_source_filter', 'tech')]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_source_filter', 'tech')]"
+								blockoverride "vd_lookup_filter_label" { text = "vd_lookup_filter_tech" }
+							}
+
+							vd_lookup_filter_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_source_filter', 'company')]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_source_filter', 'company')]"
+								blockoverride "vd_lookup_filter_label" { text = "vd_lookup_filter_company" }
+							}
+
+							vd_lookup_filter_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_source_filter', 'ig_trait')]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_source_filter', 'ig_trait')]"
+								blockoverride "vd_lookup_filter_label" { text = "vd_lookup_filter_ig_trait" }
+							}
+
+							vd_lookup_filter_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_source_filter', 'state_trait')]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_source_filter', 'state_trait')]"
+								blockoverride "vd_lookup_filter_label" { text = "vd_lookup_filter_state_trait" }
+							}
+
+							vd_lookup_filter_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_source_filter', 'char_trait')]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_source_filter', 'char_trait')]"
+								blockoverride "vd_lookup_filter_label" { text = "vd_lookup_filter_char_trait" }
+							}
+
+							vd_lookup_filter_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_source_filter', 'static_mod')]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_source_filter', 'static_mod')]"
+								blockoverride "vd_lookup_filter_label" { text = "vd_lookup_filter_static_mod" }
+							}
+
+							vd_lookup_filter_button = {
+								onclick = "[GetVariableSystem.Set('vd_lookup_source_filter', 'other')]"
+								down = "[GetVariableSystem.HasValue('vd_lookup_source_filter', 'other')]"
+								blockoverride "vd_lookup_filter_label" { text = "vd_lookup_filter_other" }
+							}
+						}
+
+						# Column Header Row (aligned with icon + 4-column B-layout card)
+						hbox = {
+							layoutpolicy_horizontal = expanding
+							size = { 0 26 }
+							margin = { 18 0 }
+							spacing = 12
+
+							textbox = {
+								layoutpolicy_horizontal = fixed
+								size = { 82 22 }
+								align = center|nobaseline
+								using = fontsize_small
+								default_format = "#low"
+								text = "vd_lookup_col_source"
+							}
+
+							textbox = {
+								layoutpolicy_horizontal = fixed
+								size = { 314 22 }
+								align = left|nobaseline
+								using = fontsize_small
+								default_format = "#low"
+								text = "vd_lookup_col_name"
+							}
+
+							textbox = {
+								layoutpolicy_horizontal = fixed
+								size = { 106 22 }
+								align = right|nobaseline
+								using = fontsize_small
+								default_format = "#low"
+								text = "vd_lookup_col_value"
+							}
+
+							textbox = {
+								layoutpolicy_horizontal = expanding
+								size = { 0 22 }
+								margin_left = 12
+								align = left|nobaseline
+								using = fontsize_small
+								default_format = "#low"
+								text = "vd_lookup_col_cond"
+							}
+						}
+
+						# Scrollable Dynamic Card List (only current metric's cards are instantiated)
+						scrollarea = {
+							layoutpolicy_horizontal = expanding
+							layoutpolicy_vertical = expanding
+							scrollbarpolicy_horizontal = always_off
+
+							scrollbar_vertical = {
+								using = vertical_scrollbar
+							}
+
+							scrollwidget = {
+								vbox = {
+									layoutpolicy_horizontal = expanding
+									margin = { 4 4 }
+									spacing = 6
+
+									vbox = {
+										layoutpolicy_horizontal = expanding
+										spacing = 6
+										datamodel = "[GetGlobalList('vd_lookup_items')]"
+
+										item = {
+											vd_lookup_entry_card = {
+												visible = "[And(And(Or(Not(GetVariableSystem.Exists('vd_lookup_source_filter')), Or(GetVariableSystem.HasValue('vd_lookup_source_filter', 'all'), GetVariableSystem.HasValue('vd_lookup_source_filter', Localize(Concatenate(Scope.GetFlagName, '_src'))))), Or(Not(GetVariableSystem.Exists('vd_lookup_dir')), Or(GetVariableSystem.HasValue('vd_lookup_dir', 'all'), GetVariableSystem.HasValue('vd_lookup_dir', Localize(Concatenate(Scope.GetFlagName, '_dir')))))), Or(Not(GetVariableSystem.Exists('vd_lookup_only_owned')), GetScriptedGui('vd_lookup_is_owned').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('item_flag', MakeScopeFlag(Scope.GetFlagName)).End)))]"
+											}
+										}
+									}
+
+									expand = {}
+								}
+							}
+						}
+					}
+				}
+
+				expand = {}
+			}
+		}
+	}
+
+	type vd_lookup_cat_button = button {
+		using = default_button
+		layoutpolicy_horizontal = expanding
+		size = { 0 32 }
+
+		textbox = {
+			parentanchor = center
+			size = { 100% 24 }
+			align = center|nobaseline
+			elide = right
+			using = fontsize_small
+			block "vd_lookup_cat_label" {
+				text = ""
+			}
+		}
+	}
+
+	type vd_lookup_dir_button = button {
+		using = default_button
+		layoutpolicy_horizontal = expanding
+		size = { 0 32 }
+
+		textbox = {
+			parentanchor = center
+			size = { 100% 24 }
+			align = center|nobaseline
+			elide = right
+			using = fontsize_small
+			block "vd_lookup_dir_label" {
+				text = ""
+			}
+		}
+	}
+
+	type vd_lookup_metric_button = button {
+		using = default_button
+		layoutpolicy_horizontal = expanding
+		size = { 0 40 }
+
+		textbox = {
+			parentanchor = vcenter|left
+			size = { 100% 30 }
+			margin = { 12 0 }
+			align = left|nobaseline
+			elide = right
+			using = fontsize_medium
+			block "vd_lookup_metric_label" {
+				text = ""
+			}
+		}
+	}
+
+	type vd_lookup_filter_button = button {
+		using = default_button
+		layoutpolicy_horizontal = expanding
+		size = { 0 36 }
+
+		textbox = {
+			parentanchor = center
+			size = { 100% 26 }
+			align = center|nobaseline
+			elide = right
+			using = fontsize_small
+			block "vd_lookup_filter_label" {
+				text = ""
+			}
+		}
+	}
+
+	type vd_lookup_active_metric_banner = hbox {
+		size = { 100% 100% }
+		spacing = 12
+		margin = { 6 0 }
+
+		textbox = {
+			autoresize = yes
+			maximumsize = { 460 32 }
+			align = left|nobaseline
+			elide = right
+			using = fontsize_large
+			default_format = "#header"
+			block "vd_lookup_active_title" {
+				text = ""
+			}
+		}
+
+		textbox = {
+			layoutpolicy_horizontal = expanding
+			size = { 0 26 }
+			align = left|nobaseline
+			elide = right
+			using = fontsize_small
+			default_format = "#low"
+			block "vd_lookup_active_key" {
+				raw_text = ""
+			}
+		}
+	}
+
+	type vd_lookup_entry_card = widget {
+		layoutpolicy_horizontal = expanding
+		size = { 0 50 }
+
+		background = {
+			using = entry_bg_simple
+		}
+
+		hbox = {
+			size = { 100% 100% }
+			margin = { 14 6 }
+			spacing = 12
+
+			# 1. Source type tag
+			textbox = {
+				layoutpolicy_horizontal = fixed
+				size = { 82 28 }
+				align = center|nobaseline
+				using = fontsize_small
+				default_format = "#low"
+				text = "[Localize(Concatenate(Scope.GetFlagName, '_tag'))]"
+			}
+
+			# 2. Proportional texticon + Entry name + Live player active/researched badge (fixed 314px wrapper)
+			widget = {
+				layoutpolicy_horizontal = fixed
+				size = { 314 34 }
+
+				hbox = {
+					size = { 100% 100% }
+					spacing = 8
+
+					# Native aspect-ratio icon rendered via @vd_ic_xxx! texticon
+					textbox = {
+						layoutpolicy_horizontal = fixed
+						size = { 34 34 }
+						align = center|nobaseline
+						fontsize = 18
+						text = "[Localize(Concatenate(Scope.GetFlagName, '_ico'))]"
+					}
+
+					textbox = {
+						layoutpolicy_horizontal = expanding
+						size = { 0 28 }
+						align = left|nobaseline
+						elide = right
+						using = fontsize_medium
+						default_format = "#bold"
+						text = "[Localize(Concatenate(Scope.GetFlagName, '_name'))]"
+						tooltip = "[Localize(Concatenate(Scope.GetFlagName, '_name'))]"
+					}
+
+					# Live player status badge: active law
+					textbox = {
+						autoresize = yes
+						align = right|nobaseline
+						using = fontsize_small
+						visible = "[GetScriptedGui('vd_lookup_is_law_active').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('item_flag', MakeScopeFlag(Scope.GetFlagName)).End)]"
+						text = "vd_lookup_badge_law_active"
+					}
+
+					# Live player status badge: researched technology
+					textbox = {
+						autoresize = yes
+						align = right|nobaseline
+						using = fontsize_small
+						visible = "[GetScriptedGui('vd_lookup_is_tech_done').IsShown(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('item_flag', MakeScopeFlag(Scope.GetFlagName)).End)]"
+						text = "vd_lookup_badge_tech_done"
+					}
+				}
+			}
+
+			# 3. Modifier value (#P green / #N red / #V neutral) directly next to name
+			textbox = {
+				layoutpolicy_horizontal = fixed
+				size = { 106 30 }
+				align = right|nobaseline
+				using = fontsize_large
+				text = "[Localize(Concatenate(Scope.GetFlagName, '_val'))]"
+			}
+
+			# 4. Condition / context summary (with hover tooltip)
+			textbox = {
+				layoutpolicy_horizontal = expanding
+				size = { 0 26 }
+				margin_left = 12
+				align = left|nobaseline
+				elide = right
+				using = fontsize_small
+				default_format = "#low"
+				text = "[Localize(Concatenate(Scope.GetFlagName, '_cond'))]"
+				tooltip = "[Localize(Concatenate(Scope.GetFlagName, '_cond'))]"
+			}
+		}
+	}
+}

@@ -1,0 +1,51 @@
+﻿l_simp_chinese:
+ # CMF Sidebar Button (DO NOT define bare `vd_lookup_sidebar_button:` key — Scope.GetFlagName localizes it!)
+ vd_lookup_sidebar_button_desc: "修正反查"
+ vd_lookup_sidebar_button_tooltip: "打开修正来源反查面板（快捷键 V）"
+
+ # Window & Filter UI
+ vd_lookup_window_title: "修正来源反查面板"
+ vd_lookup_metrics_header: "指标目录"
+ vd_lookup_cat_pinned: "常用"
+ vd_lookup_cat_all: "全部"
+ vd_lookup_cat_country: "国家"
+ vd_lookup_cat_economy: "经济"
+ vd_lookup_cat_pop: "人口"
+ vd_lookup_cat_military: "军事"
+ vd_lookup_dir_all: "全部"
+ vd_lookup_dir_pos: "#P 增益#!"
+ vd_lookup_dir_neg: "#N 惩罚#!"
+ vd_lookup_only_owned: "#P 仅看生效/已研#!"
+ vd_lookup_only_owned_tooltip: "仅显示当前国家已生效的法律与已研发的科技"
+ vd_lookup_filter_all: "全部"
+ vd_lookup_filter_law: "法律"
+ vd_lookup_filter_tech: "科技"
+ vd_lookup_filter_company: "公司"
+ vd_lookup_filter_ig_trait: "利益集团"
+ vd_lookup_filter_state_trait: "地区特质"
+ vd_lookup_filter_char_trait: "角色特质"
+ vd_lookup_filter_static_mod: "静态修正"
+ vd_lookup_filter_other: "法令军备"
+
+ # Source Type Tags
+ vd_lookup_tag_law: "法律"
+ vd_lookup_tag_tech: "科技"
+ vd_lookup_tag_company: "公司"
+ vd_lookup_tag_ig_trait: "利益集团"
+ vd_lookup_tag_state_trait: "地区特质"
+ vd_lookup_tag_char_trait: "角色特质"
+ vd_lookup_tag_static_mod: "静态修正"
+ vd_lookup_tag_decree: "地区法令"
+ vd_lookup_tag_mob: "动员选项"
+ vd_lookup_tag_ship: "舰船改装"
+ vd_lookup_tag_other: "其他"
+
+ # Live Player Status Badges
+ vd_lookup_badge_law_active: "#P 生效中#!"
+ vd_lookup_badge_tech_done: "#P 已研发#!"
+
+ # Table Column Headers
+ vd_lookup_col_source: "来源"
+ vd_lookup_col_name: "名称"
+ vd_lookup_col_value: "数值"
+ vd_lookup_col_cond: "触发条件 / 说明"
